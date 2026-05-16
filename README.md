@@ -48,3 +48,14 @@ Hi, I am Daniel and my favorite protein is the [mitochondrial superoxide dismuta
 
 # Making (late) changes
 Hi, my name is Jonathan and I recently learned about the [major vault protein](https://www.uniprot.org/uniprotkb/Q14764/entry#function)
+
+# Sandpit addition, from 2026
+Hi, I'm Adithyan, and one of my favourite proteins is [titin](https://www.rcsb.org/structure/1BPV)
+Thank you for designing this course!
+
+
+
+
+
+Hi, I'm Adithyan, and one of my favourite proteins is [titin](https://www.rcsb.org/structure/1BPV).
+
